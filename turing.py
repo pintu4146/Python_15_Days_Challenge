@@ -1,10 +1,9 @@
 
-
 # ll, then insert some node , then reverse
 
 
 class Node:
-    def __init__(self, data:int)-> None:
+    def __init__(self, data :int )-> None:
         self.data = data
         self.next = None
 
@@ -15,7 +14,7 @@ class Node:
 head = Node(10)
 # print(head)
 head.next = Node(20)
-current= head
+curren t= head
 # while current is not None:
 #     print(current.data, end=' -> ')
 #     current = current.next
@@ -38,14 +37,14 @@ def reverse_ll():
 
 reverse_ll()
 
-lst = [10, 4, 3, 2, 1, 11, 12, 13, 14,15],  [2,4,6,8,12]
+lst = [10, 4, 3, 2, 1, 11, 12, 13, 14 ,15],  [2 ,4 ,6 ,8 ,12]
 # we want to get the output 1, 2, 3, 4, 5
 lst.sort(lst)
 print(lst)
 max_seq_till_now  = 0
 max_seq = 0
-for i in range(len(lst)-1):
-    if abs(lst[i] + lst[i+1]) == 1:
+for i in range(len(lst ) -1):
+    if abs(lst[i] + lst[ i +1]) == 1:
         max_seq += 1
     else:
         max_seq_till_now = max(max_seq, )
@@ -115,17 +114,3 @@ groupby storeid, purchage_amount
 
 
 """
-
-
-
-
-
-
-
-
-
-
-
-
-
-

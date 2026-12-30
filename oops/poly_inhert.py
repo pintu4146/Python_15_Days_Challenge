@@ -28,13 +28,19 @@ Input = "$84,123"
 output = "$32,148"
 """
 
-def reverse_only_num(intput: str):
-    i , j = 0 , len(intput)-1
 
-    while i < j :
+def reverse_only_num(intput: str):
+    """
+
+    :param intput:
+    :return:
+    """
+    i, j = 0, len(intput) - 1
+
+    while i < j:
         # 84, 123
         if int(intput[i]).isdigit() and int(intput[j]).isdigit():
-            intput[i] , intput[j] = intput[j], intput[i]
+            intput[i], intput[j] = intput[j], intput[i]
             i += 1
             j -= 1
         elif intput[i].isdigit() == False:
@@ -43,9 +49,6 @@ def reverse_only_num(intput: str):
             j -= 1
     return intput
 
+
 In = "$84,123"
 print(reverse_only_num(intput=In))
-
-
-
-

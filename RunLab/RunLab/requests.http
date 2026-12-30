@@ -1,0 +1,23 @@
+### Check wiring
+GET http://127.0.0.1:8000/health
+
+### Once the FastAPI drill is finished, expect 200
+POST http://127.0.0.1:8000/preview
+Content-Type: application/json
+
+{"cell":"SRAM_01","delay_ns":0,"passed":false}
+
+### Swapped types should return 422
+POST http://127.0.0.1:8000/preview
+Content-Type: application/json
+
+{"cell":"SRAM_01","delay_ns":false,"passed":0}
+
+### After all three exercises, expect 201
+POST http://127.0.0.1:8000/runs
+Content-Type: application/json
+
+{"cell":"SRAM_01","delay_ns":0,"passed":false}
+
+### Replace 1 with the id returned above
+GET http://127.0.0.1:8000/runs/1

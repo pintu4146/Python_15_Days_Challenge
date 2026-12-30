@@ -15,6 +15,10 @@ class StudentAverageMarks:
 
     @property
     def avarage_marks(self):
+        """
+
+        :return:
+        """
         avg_marks = (self.sub_1 + self.sub_2 + self.sub_3) / 3
         print(f'avg marks of {self.s_name}: {avg_marks}')
         return avg_marks
